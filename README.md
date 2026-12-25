@@ -193,3 +193,7 @@ Formats pris en charge :
 4.  Exporter les fichiers mis à jour.
 
 Aucune installation requise.
+
+## Licence
+
+Projet sous licence [MIT](LICENSE).
